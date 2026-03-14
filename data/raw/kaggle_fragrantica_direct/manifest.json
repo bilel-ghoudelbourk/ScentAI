@@ -1,0 +1,20 @@
+{
+  "source_id": "kaggle_fragrantica_direct",
+  "name": "Kaggle Fragrantica.com Fragrance Dataset",
+  "source_url": "https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset",
+  "upstream_url": "https://www.fragrantica.com/",
+  "priority": "P1",
+  "download_access": "manual",
+  "generated_at": "2026-03-14T08:18:44+00:00",
+  "artifacts": [
+    {
+      "filename": "fra_perfumes.csv",
+      "url": "https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 32227786,
+      "sha256": "4e5a760e368f949095099c66e360b9dea11b1d0818f80c73eb4c3b7cd654e5ca",
+      "downloaded_at": null
+    }
+  ]
+}

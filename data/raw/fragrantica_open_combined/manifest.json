@@ -1,0 +1,20 @@
+{
+  "source_id": "fragrantica_open_combined",
+  "name": "Fragrantica-derived combined CSV",
+  "source_url": "https://github.com/sir-omoreno/perfume_designer_app",
+  "upstream_url": "https://raw.githubusercontent.com/sir-omoreno/perfume_designer_app/main/perfume_data_combined.csv",
+  "priority": "P0",
+  "download_access": "direct",
+  "generated_at": "2026-03-14T07:08:37+00:00",
+  "artifacts": [
+    {
+      "filename": "perfume_data_combined.csv",
+      "url": "https://raw.githubusercontent.com/sir-omoreno/perfume_designer_app/main/perfume_data_combined.csv",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 831844,
+      "sha256": "e27b748e30c58a73ab487fbba89811036bd9a34a34c8c63d5309eda259ee644f",
+      "downloaded_at": null
+    }
+  ]
+}

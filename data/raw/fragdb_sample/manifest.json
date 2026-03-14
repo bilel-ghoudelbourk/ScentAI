@@ -1,0 +1,47 @@
+{
+  "source_id": "fragdb_sample",
+  "name": "FragDB sample dataset",
+  "source_url": "https://huggingface.co/datasets/FragDBnet/fragrance-database",
+  "upstream_url": "https://www.fragdb.com/",
+  "priority": "P0",
+  "download_access": "direct",
+  "generated_at": "2026-03-14T07:08:37+00:00",
+  "artifacts": [
+    {
+      "filename": "fragrances.csv",
+      "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/fragrances.csv?download=true",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 71609,
+      "sha256": "b9ef1385a041a665025e0bc609e31c15ae6499d624341235959de504411acea9",
+      "downloaded_at": null
+    },
+    {
+      "filename": "brands.csv",
+      "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/brands.csv?download=true",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 19890,
+      "sha256": "fa31f371450cc73734ced32f09d28506c612289493db3493f687ef74517724cb",
+      "downloaded_at": null
+    },
+    {
+      "filename": "accords.csv",
+      "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/accords.csv?download=true",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 392,
+      "sha256": "ab7b497269cf8930521d77c9b3b5e7a9ea268ca095eb6e4ca0fcf9d528d905aa",
+      "downloaded_at": null
+    },
+    {
+      "filename": "perfumers.csv",
+      "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/perfumers.csv?download=true",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 22537,
+      "sha256": "d5aa11c0b30da1bb2737044c33febf588d79342b99ce3fa141bb4d2b1fe08c6b",
+      "downloaded_at": null
+    }
+  ]
+}

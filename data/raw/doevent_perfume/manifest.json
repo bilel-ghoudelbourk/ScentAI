@@ -1,0 +1,20 @@
+{
+  "source_id": "doevent_perfume",
+  "name": "Hugging Face doevent/perfume",
+  "source_url": "https://huggingface.co/datasets/doevent/perfume",
+  "upstream_url": "https://huggingface.co/datasets/doevent/perfume",
+  "priority": "P1",
+  "download_access": "direct",
+  "generated_at": "2026-03-14T07:10:48+00:00",
+  "artifacts": [
+    {
+      "filename": "pefume.parquet",
+      "url": "https://huggingface.co/datasets/doevent/perfume/resolve/main/pefume.parquet?download=true",
+      "format": "parquet",
+      "status": "skipped_existing",
+      "size_bytes": 6322029,
+      "sha256": "8c9fc83cc9a632b0f9456b513f763be4085a4284b1f055366d95cfe1253c0558",
+      "downloaded_at": null
+    }
+  ]
+}

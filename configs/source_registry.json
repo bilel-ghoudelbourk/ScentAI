@@ -1,0 +1,399 @@
+{
+  "catalog_version": "0.2.0",
+  "generated_at": "2026-03-14",
+  "sources": [
+    {
+      "source_id": "parfumo_tidytuesday",
+      "name": "Parfumo Fragrance Dataset (TidyTuesday mirror)",
+      "source_url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-12-10",
+      "upstream_url": "https://www.kaggle.com/datasets/olgagmiufana1/parfumo-fragrance-dataset",
+      "source_type": "structured_dataset",
+      "estimated_records": 59325,
+      "format": ["csv"],
+      "languages": ["en"],
+      "core_fields": [
+        "brand",
+        "perfume",
+        "department",
+        "type",
+        "mainaccord1",
+        "mainaccord2",
+        "mainaccord3",
+        "mainaccord4",
+        "top",
+        "middle",
+        "base",
+        "perfumer",
+        "year",
+        "rating",
+        "number_votes"
+      ],
+      "image_fields": [],
+      "relation_fields": [],
+      "license": "Mirror is public through TidyTuesday; upstream rights must be reviewed before public redistribution",
+      "public_reuse_risk": "medium",
+      "integration_difficulty": "low",
+      "priority": "P0",
+      "status": "verified_public_metadata",
+      "download": {
+        "access": "direct",
+        "artifacts": [
+          {
+            "filename": "parfumo_data_clean.csv",
+            "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/parfumo_data_clean.csv",
+            "format": "csv",
+            "description": "Cleaned TidyTuesday Parfumo extract"
+          },
+          {
+            "filename": "README.md",
+            "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/readme.md",
+            "format": "md",
+            "description": "Source documentation"
+          }
+        ]
+      },
+      "notes": "Best open backbone for canonical perfume identity and note structure."
+    },
+    {
+      "source_id": "fragrantica_open_combined",
+      "name": "Fragrantica-derived combined CSV",
+      "source_url": "https://github.com/sir-omoreno/perfume_designer_app",
+      "upstream_url": "https://raw.githubusercontent.com/sir-omoreno/perfume_designer_app/main/perfume_data_combined.csv",
+      "source_type": "structured_dataset",
+      "estimated_records": 1466,
+      "format": ["csv"],
+      "languages": ["en"],
+      "core_fields": [
+        "perfume",
+        "house",
+        "gender",
+        "top notes",
+        "middle notes",
+        "base notes",
+        "main accord1",
+        "main accord2",
+        "main accord3",
+        "main accord4",
+        "description",
+        "rating value",
+        "number votes",
+        "longivity",
+        "sillage",
+        "gender_vote",
+        "price value"
+      ],
+      "image_fields": ["img"],
+      "relation_fields": [],
+      "license": "Repository is public, but upstream Fragrantica rights must be reviewed",
+      "public_reuse_risk": "high",
+      "integration_difficulty": "low",
+      "priority": "P0",
+      "status": "verified_public_metadata",
+      "download": {
+        "access": "direct",
+        "artifacts": [
+          {
+            "filename": "perfume_data_combined.csv",
+            "url": "https://raw.githubusercontent.com/sir-omoreno/perfume_designer_app/main/perfume_data_combined.csv",
+            "format": "csv",
+            "description": "Combined Fragrantica-derived perfume dataset"
+          }
+        ]
+      },
+      "notes": "Excellent bootstrap for notes, accords, descriptions, and image URLs."
+    },
+    {
+      "source_id": "goldenscent_final_df",
+      "name": "Goldenscent product dataset",
+      "source_url": "https://github.com/rawanalqarni/Perfumes_Recommender",
+      "upstream_url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/final_df.csv",
+      "source_type": "structured_dataset",
+      "estimated_records": 6440,
+      "format": ["csv"],
+      "languages": ["en", "ar"],
+      "core_fields": [
+        "Name",
+        "Designer",
+        "Concentration",
+        "ml",
+        "Sex",
+        "Type",
+        "Price",
+        "PriceAfterDiscount",
+        "Included",
+        "NumberAvailable",
+        "Description",
+        "Olfactory_Family",
+        "fragrance_note"
+      ],
+      "image_fields": ["perfumeImg_Link"],
+      "relation_fields": [],
+      "license": "Repository is public; commercial reuse of copied product media must be reviewed",
+      "public_reuse_risk": "high",
+      "integration_difficulty": "low",
+      "priority": "P0",
+      "status": "verified_public_metadata",
+      "download": {
+        "access": "direct",
+        "artifacts": [
+          {
+            "filename": "final_df.csv",
+            "url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/final_df.csv",
+            "format": "csv",
+            "description": "Main Goldenscent product dataset"
+          },
+          {
+            "filename": "Reviews_Dataset.csv",
+            "url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/Reviews_Dataset.csv",
+            "format": "csv",
+            "description": "Goldenscent review table"
+          }
+        ]
+      },
+      "notes": "Strong source for product catalog enrichment, pricing, and image coverage."
+    },
+    {
+      "source_id": "goldenscent_reviews",
+      "name": "Goldenscent review dataset",
+      "source_url": "https://github.com/rawanalqarni/Perfumes_Recommender",
+      "upstream_url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/Reviews_Dataset.csv",
+      "source_type": "structured_dataset",
+      "estimated_records": 489,
+      "format": ["csv"],
+      "languages": ["en", "ar"],
+      "core_fields": ["Name", "Rating", "Review", "Date"],
+      "image_fields": [],
+      "relation_fields": [],
+      "license": "Repository is public; review reuse requires policy review",
+      "public_reuse_risk": "medium",
+      "integration_difficulty": "low",
+      "priority": "P1",
+      "status": "verified_public_metadata",
+      "download": {
+        "access": "direct",
+        "artifacts": [
+          {
+            "filename": "Reviews_Dataset.csv",
+            "url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/Reviews_Dataset.csv",
+            "format": "csv",
+            "description": "Goldenscent review table"
+          }
+        ]
+      },
+      "notes": "Useful as a separate review fact table, not as a primary perfume source."
+    },
+    {
+      "source_id": "fragdb_sample",
+      "name": "FragDB sample dataset",
+      "source_url": "https://huggingface.co/datasets/FragDBnet/fragrance-database",
+      "upstream_url": "https://www.fragdb.com/",
+      "source_type": "relational_dataset",
+      "estimated_records": 122367,
+      "format": ["csv"],
+      "languages": ["en"],
+      "core_fields": [
+        "fragrances",
+        "brands",
+        "accords",
+        "perfumers",
+        "brand_profile"
+      ],
+      "image_fields": ["fragrance image URLs"],
+      "relation_fields": ["linked fragrance references", "accord links", "brand links"],
+      "license": "Sample published on Hugging Face; full dataset is commercial and reuse must be reviewed",
+      "public_reuse_risk": "medium",
+      "integration_difficulty": "medium",
+      "priority": "P0",
+      "status": "verified_public_metadata",
+      "download": {
+        "access": "direct",
+        "artifacts": [
+          {
+            "filename": "fragrances.csv",
+            "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/fragrances.csv?download=true",
+            "format": "csv",
+            "description": "Main fragrance table"
+          },
+          {
+            "filename": "brands.csv",
+            "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/brands.csv?download=true",
+            "format": "csv",
+            "description": "Brand dimension table"
+          },
+          {
+            "filename": "accords.csv",
+            "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/accords.csv?download=true",
+            "format": "csv",
+            "description": "Accord lookup table"
+          },
+          {
+            "filename": "perfumers.csv",
+            "url": "https://huggingface.co/datasets/FragDBnet/fragrance-database/resolve/main/perfumers.csv?download=true",
+            "format": "csv",
+            "description": "Perfumer lookup table"
+          }
+        ]
+      },
+      "notes": "Best model for the future warehouse schema and for relation tables."
+    },
+    {
+      "source_id": "doevent_perfume",
+      "name": "Hugging Face doevent/perfume",
+      "source_url": "https://huggingface.co/datasets/doevent/perfume",
+      "upstream_url": "https://huggingface.co/datasets/doevent/perfume",
+      "source_type": "structured_dataset",
+      "estimated_records": 26100,
+      "format": ["parquet"],
+      "languages": ["en"],
+      "core_fields": [
+        "brand_name",
+        "perfume_name",
+        "perfume_rating",
+        "gender",
+        "perfume_type",
+        "description",
+        "ingredients",
+        "olfactive_family",
+        "olfactive_subfamily",
+        "launched_year",
+        "origin"
+      ],
+      "image_fields": ["perfume_img_url"],
+      "relation_fields": [],
+      "license": "Dataset card states MIT; upstream media still needs separate review",
+      "public_reuse_risk": "medium",
+      "integration_difficulty": "low",
+      "priority": "P1",
+      "status": "verified_public_metadata",
+      "download": {
+        "access": "direct",
+        "artifacts": [
+          {
+            "filename": "pefume.parquet",
+            "url": "https://huggingface.co/datasets/doevent/perfume/resolve/main/pefume.parquet?download=true",
+            "format": "parquet",
+            "description": "Main perfume dataset parquet file"
+          }
+        ]
+      },
+      "notes": "Excellent complement for images, textual descriptions, and olfactive taxonomy."
+    },
+    {
+      "source_id": "perfume_description_metadata",
+      "name": "Hugging Face MrBob23/perfume-description",
+      "source_url": "https://huggingface.co/datasets/MrBob23/perfume-description",
+      "upstream_url": "https://huggingface.co/datasets/MrBob23/perfume-description",
+      "source_type": "structured_dataset",
+      "estimated_records": 255,
+      "format": ["json", "parquet"],
+      "languages": ["en"],
+      "core_fields": [
+        "title",
+        "subtitle",
+        "gender",
+        "description",
+        "notes",
+        "accords",
+        "gender_ratings",
+        "seasonal_ratings",
+        "value_ratings"
+      ],
+      "image_fields": ["image_url"],
+      "relation_fields": [],
+      "license": "Review dataset card and upstream media terms before redistribution",
+      "public_reuse_risk": "medium",
+      "integration_difficulty": "low",
+      "priority": "P2",
+      "status": "candidate_pending_direct_artifact",
+      "download": {
+        "access": "manual",
+        "manual_steps": [
+          "Open the dataset card on Hugging Face.",
+          "Inspect the Files and versions tab.",
+          "Add the exact artifact URLs to the registry before automated download."
+        ]
+      },
+      "notes": "Small but dense enrichment source for descriptions and vote distributions."
+    },
+    {
+      "source_id": "fragrantica_36k_notes",
+      "name": "Fragrantica 36k perfume-note graph",
+      "source_url": "https://github.com/rdemarqui/perfume_recommender",
+      "upstream_url": "https://github.com/rdemarqui/perfume_recommender",
+      "source_type": "structured_dataset",
+      "estimated_records": 36969,
+      "format": ["csv", "xlsx"],
+      "languages": ["en"],
+      "core_fields": ["brand", "perfume", "scent graph"],
+      "image_fields": [],
+      "relation_fields": ["note graph"],
+      "license": "Repository is public, but upstream source rights must be reviewed",
+      "public_reuse_risk": "high",
+      "integration_difficulty": "medium",
+      "priority": "P1",
+      "status": "candidate_pending_direct_artifact",
+      "download": {
+        "access": "manual",
+        "manual_steps": [
+          "Inspect the repository data folder for the exact raw file names.",
+          "Add verified raw download URLs to the registry before automated download."
+        ]
+      },
+      "notes": "Great for building note similarity and coverage benchmarking."
+    },
+    {
+      "source_id": "kaggle_fragrantica_direct",
+      "name": "Kaggle Fragrantica.com Fragrance Dataset",
+      "source_url": "https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset",
+      "upstream_url": "https://www.fragrantica.com/",
+      "source_type": "structured_dataset",
+      "estimated_records": 70103,
+      "format": ["csv"],
+      "languages": ["en"],
+      "core_fields": [],
+      "image_fields": [],
+      "relation_fields": [],
+      "license": "Requires direct download and upstream review",
+      "public_reuse_risk": "high",
+      "integration_difficulty": "medium",
+      "priority": "P1",
+      "status": "verified_local_manual_download",
+      "download": {
+        "access": "manual",
+        "manual_steps": [
+          "Download the dataset manually with a Kaggle account or API token.",
+          "Store the original archive under data/raw/kaggle_fragrantica_direct/.",
+          "Record the archive name and checksum in the manifest."
+        ]
+      },
+      "notes": "Large manually downloaded Kaggle CSV observed locally as fra_perfumes.csv with 70,103 rows; strong coverage but needs brand/name parsing from URL + text."
+    },
+    {
+      "source_id": "kaggle_aromo_direct",
+      "name": "Kaggle Aromo.ru Fragrance Dataset",
+      "source_url": "https://www.kaggle.com/datasets/olgagmiufana1/aromo-ru-fragrance-dataset",
+      "upstream_url": "https://aromo.ru/",
+      "source_type": "structured_dataset",
+      "estimated_records": 78409,
+      "format": ["csv"],
+      "languages": ["ru"],
+      "core_fields": [],
+      "image_fields": [],
+      "relation_fields": [],
+      "license": "Requires direct download and upstream review",
+      "public_reuse_risk": "high",
+      "integration_difficulty": "medium",
+      "priority": "P2",
+      "status": "verified_local_manual_download",
+      "download": {
+        "access": "manual",
+        "manual_steps": [
+          "Download the dataset manually with a Kaggle account or API token.",
+          "Store the original archive under data/raw/kaggle_aromo_direct/.",
+          "Record the archive name and checksum in the manifest."
+        ]
+      },
+      "notes": "Large manually downloaded Kaggle CSV observed locally as aromo_ru.csv with 78,409 rows; very strong structured note coverage, but Russian labels still need normalization."
+    }
+  ]
+}

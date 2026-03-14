@@ -1,0 +1,20 @@
+{
+  "source_id": "kaggle_aromo_direct",
+  "name": "Kaggle Aromo.ru Fragrance Dataset",
+  "source_url": "https://www.kaggle.com/datasets/olgagmiufana1/aromo-ru-fragrance-dataset",
+  "upstream_url": "https://aromo.ru/",
+  "priority": "P2",
+  "download_access": "manual",
+  "generated_at": "2026-03-14T08:18:44+00:00",
+  "artifacts": [
+    {
+      "filename": "aromo_ru.csv",
+      "url": "https://www.kaggle.com/datasets/olgagmiufana1/aromo-ru-fragrance-dataset",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 19857808,
+      "sha256": "6f2d0dcd00f096bf439072e041a25114a2ceffa872e98344469a3b122a95a168",
+      "downloaded_at": null
+    }
+  ]
+}

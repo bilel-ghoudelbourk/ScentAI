@@ -1,0 +1,29 @@
+{
+  "source_id": "goldenscent_final_df",
+  "name": "Goldenscent product dataset",
+  "source_url": "https://github.com/rawanalqarni/Perfumes_Recommender",
+  "upstream_url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/final_df.csv",
+  "priority": "P0",
+  "download_access": "direct",
+  "generated_at": "2026-03-14T07:08:37+00:00",
+  "artifacts": [
+    {
+      "filename": "final_df.csv",
+      "url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/final_df.csv",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 3417316,
+      "sha256": "9cd2e1e51723420a3ac022d2118bd8826b3c18fd3ab2b589e9be7fa15bebf780",
+      "downloaded_at": null
+    },
+    {
+      "filename": "Reviews_Dataset.csv",
+      "url": "https://raw.githubusercontent.com/rawanalqarni/Perfumes_Recommender/main/Datasets/Reviews_Dataset.csv",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 478760,
+      "sha256": "e8de2a71ddd178c883d1e7aec96fa8932bbdd3aea68c987815b08e8e1aa58f11",
+      "downloaded_at": null
+    }
+  ]
+}

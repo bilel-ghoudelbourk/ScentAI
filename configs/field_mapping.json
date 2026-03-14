@@ -1,0 +1,140 @@
+{
+  "schema_version": "0.1.0",
+  "sources": {
+    "parfumo_tidytuesday": {
+      "record_grain": "one row per perfume",
+      "canonical_mapping": {
+        "display_name": ["perfume"],
+        "brand": ["brand"],
+        "gender": ["department"],
+        "concentration": ["type"],
+        "main_accords": ["mainaccord1", "mainaccord2", "mainaccord3", "mainaccord4"],
+        "top_notes": ["top"],
+        "heart_notes": ["middle"],
+        "base_notes": ["base"],
+        "perfumer_list": ["perfumer"],
+        "release_year": ["year"],
+        "rating": ["rating"],
+        "rating_count": ["number_votes"]
+      },
+      "notes": [
+        "Split note columns into arrays using the raw source separators.",
+        "Map department values into the canonical gender vocabulary."
+      ]
+    },
+    "fragrantica_open_combined": {
+      "record_grain": "one row per perfume",
+      "canonical_mapping": {
+        "display_name": ["perfume"],
+        "brand": ["house"],
+        "gender": ["gender"],
+        "top_notes": ["top notes"],
+        "heart_notes": ["middle notes"],
+        "base_notes": ["base notes"],
+        "main_accords": ["main accord1", "main accord2", "main accord3", "main accord4"],
+        "description": ["description"],
+        "community_image_url": ["img"],
+        "source_urls": ["url"],
+        "raw_external_ids": ["perfume id"],
+        "rating": ["rating value"],
+        "rating_count": ["number votes"],
+        "longevity": ["longivity"],
+        "sillage": ["sillage"]
+      },
+      "notes": [
+        "Map gender_vote and price value into optional enrichment columns if they are retained.",
+        "Normalize the longivity spelling during staging."
+      ]
+    },
+    "goldenscent_final_df": {
+      "record_grain": "one row per product listing",
+      "canonical_mapping": {
+        "display_name": ["Name"],
+        "brand": ["Designer"],
+        "concentration": ["Concentration"],
+        "gender": ["Sex"],
+        "description": ["Description"],
+        "olfactive_family": ["Olfactory_Family"],
+        "image_url": ["perfumeImg_Link"],
+        "source_urls": ["perfume_url"]
+      },
+      "notes": [
+        "Bottle size and pricing belong in a commerce extension table.",
+        "fragrance_note should be parsed into note arrays while preserving the raw text."
+      ]
+    },
+    "goldenscent_reviews": {
+      "record_grain": "one row per review",
+      "canonical_mapping": {
+        "display_name": ["Name"],
+        "rating": ["Rating"]
+      },
+      "notes": [
+        "This dataset should populate perfume_reviews, not master_perfumes.",
+        "Review text and review date should remain in the review fact table."
+      ]
+    },
+    "fragdb_sample": {
+      "record_grain": "relational multi-table",
+      "canonical_mapping": {
+        "master_perfumes": ["fragrances"],
+        "brands": ["brands"],
+        "perfume_accords": ["accords"],
+        "perfumers": ["perfumers"],
+        "brand_profile": ["brand_profile"]
+      },
+      "notes": [
+        "Use this source as the main reference for warehouse normalization.",
+        "Any linked fragrance fields should later feed perfume_relations."
+      ]
+    },
+    "doevent_perfume": {
+      "record_grain": "one row per perfume",
+      "canonical_mapping": {
+        "display_name": ["perfume_name"],
+        "brand": ["brand_name"],
+        "rating": ["perfume_rating"],
+        "gender": ["gender"],
+        "concentration": ["perfume_type"],
+        "image_url": ["perfume_img_url"],
+        "description": ["description"],
+        "top_notes": ["ingredients"],
+        "olfactive_family": ["olfactive_family"],
+        "olfactive_subfamily": ["olfactive_subfamily"],
+        "release_year": ["launched_year"]
+      },
+      "notes": [
+        "Ingredients may need to be split into notes and ingredient-like descriptors.",
+        "Origin can be stored in an optional provenance or brand-country extension."
+      ]
+    },
+    "perfume_description_metadata": {
+      "record_grain": "one row per perfume",
+      "canonical_mapping": {
+        "display_name": ["title"],
+        "brand": ["subtitle"],
+        "gender": ["gender"],
+        "description": ["description"],
+        "main_accords": ["accords"],
+        "top_notes": ["notes"],
+        "image_url": ["image_url"],
+        "season": ["seasonal_ratings"]
+      },
+      "notes": [
+        "Gender and value ratings can be preserved in auxiliary JSON fields if needed."
+      ]
+    },
+    "fragrantica_36k_notes": {
+      "record_grain": "one row per perfume",
+      "canonical_mapping": {
+        "display_name": ["perfume"],
+        "brand": ["brand"],
+        "top_notes": ["scent graph"]
+      },
+      "notes": [
+        "Use this source mainly for note graph enrichment and similarity features.",
+        "Do not rely on it alone for descriptions or media."
+      ]
+    }
+  }
+}

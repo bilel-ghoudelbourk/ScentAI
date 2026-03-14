@@ -1,0 +1,29 @@
+{
+  "source_id": "parfumo_tidytuesday",
+  "name": "Parfumo Fragrance Dataset (TidyTuesday mirror)",
+  "source_url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-12-10",
+  "upstream_url": "https://www.kaggle.com/datasets/olgagmiufana1/parfumo-fragrance-dataset",
+  "priority": "P0",
+  "download_access": "direct",
+  "generated_at": "2026-03-14T07:08:37+00:00",
+  "artifacts": [
+    {
+      "filename": "parfumo_data_clean.csv",
+      "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/parfumo_data_clean.csv",
+      "format": "csv",
+      "status": "skipped_existing",
+      "size_bytes": 12795322,
+      "sha256": "94956339772a02c0355ff3f9de4f15cd3f078a124b2829dde30bcee83446cc7d",
+      "downloaded_at": null
+    },
+    {
+      "filename": "README.md",
+      "url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/readme.md",
+      "format": "md",
+      "status": "skipped_existing",
+      "size_bytes": 10013,
+      "sha256": "1fcd6b65aca931d866a1c3e234019669b313baa61b4aa5cf2794bb10ee8e564c",
+      "downloaded_at": null
+    }
+  ]
+}

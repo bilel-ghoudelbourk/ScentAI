@@ -1,0 +1,273 @@
+{
+  "schema_version": "0.1.0",
+  "canonical_dataset": {
+    "name": "master_perfumes",
+    "primary_key": "perfume_id",
+    "description": "Canonical perfume dataset merged from multiple structured and semi-structured sources.",
+    "fields": [
+      {
+        "name": "perfume_id",
+        "type": "string",
+        "required": true,
+        "description": "Stable canonical perfume identifier."
+      },
+      {
+        "name": "canonical_name",
+        "type": "string",
+        "required": true,
+        "description": "Normalized perfume name used for matching and clustering."
+      },
+      {
+        "name": "display_name",
+        "type": "string",
+        "required": true,
+        "description": "Best human-readable perfume name."
+      },
+      {
+        "name": "brand",
+        "type": "string",
+        "required": true,
+        "description": "Canonical perfume brand."
+      },
+      {
+        "name": "concentration",
+        "type": "string",
+        "required": false,
+        "description": "EDT, EDP, Parfum, Extrait, Cologne, and similar variants."
+      },
+      {
+        "name": "release_year",
+        "type": "integer",
+        "required": false,
+        "description": "Initial release year if known."
+      },
+      {
+        "name": "gender",
+        "type": "string",
+        "required": false,
+        "description": "Target gender or department label."
+      },
+      {
+        "name": "perfumer_list",
+        "type": "array[string]",
+        "required": false,
+        "description": "List of associated perfumers."
+      },
+      {
+        "name": "top_notes",
+        "type": "array[string]",
+        "required": false,
+        "description": "Top or opening notes."
+      },
+      {
+        "name": "heart_notes",
+        "type": "array[string]",
+        "required": false,
+        "description": "Heart or middle notes."
+      },
+      {
+        "name": "base_notes",
+        "type": "array[string]",
+        "required": false,
+        "description": "Base or drydown notes."
+      },
+      {
+        "name": "main_accords",
+        "type": "array[string]",
+        "required": false,
+        "description": "Main accords sorted by confidence or prominence."
+      },
+      {
+        "name": "olfactive_family",
+        "type": "array[string]",
+        "required": false,
+        "description": "Broad olfactive family labels."
+      },
+      {
+        "name": "olfactive_subfamily",
+        "type": "array[string]",
+        "required": false,
+        "description": "More specific olfactive subfamily labels."
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "required": false,
+        "description": "Primary merged textual description."
+      },
+      {
+        "name": "rating",
+        "type": "number",
+        "required": false,
+        "description": "Normalized rating score."
+      },
+      {
+        "name": "rating_count",
+        "type": "integer",
+        "required": false,
+        "description": "Number of votes or ratings behind the score."
+      },
+      {
+        "name": "longevity",
+        "type": "string",
+        "required": false,
+        "description": "Normalized longevity bucket."
+      },
+      {
+        "name": "sillage",
+        "type": "string",
+        "required": false,
+        "description": "Normalized projection or sillage bucket."
+      },
+      {
+        "name": "season",
+        "type": "array[string]",
+        "required": false,
+        "description": "Recommended seasons."
+      },
+      {
+        "name": "occasion",
+        "type": "array[string]",
+        "required": false,
+        "description": "Recommended occasions."
+      },
+      {
+        "name": "similar_perfumes",
+        "type": "array[string]",
+        "required": false,
+        "description": "Canonical perfume IDs or labels considered olfactively close."
+      },
+      {
+        "name": "dupes",
+        "type": "array[string]",
+        "required": false,
+        "description": "Canonical perfume IDs or labels considered clones or inspirations."
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "required": false,
+        "description": "Current preferred image exposed to downstream applications."
+      },
+      {
+        "name": "image_source",
+        "type": "string",
+        "required": false,
+        "description": "Source chosen for the active image."
+      },
+      {
+        "name": "official_image_url",
+        "type": "string",
+        "required": false,
+        "description": "Official or brand-provided image when available."
+      },
+      {
+        "name": "community_image_url",
+        "type": "string",
+        "required": false,
+        "description": "Community or retailer image when official media is unavailable."
+      },
+      {
+        "name": "generated_cover_url",
+        "type": "string",
+        "required": false,
+        "description": "Fallback generated cover for missing or non-reusable media."
+      },
+      {
+        "name": "source_list",
+        "type": "array[string]",
+        "required": true,
+        "description": "List of contributing source identifiers."
+      },
+      {
+        "name": "source_urls",
+        "type": "array[string]",
+        "required": false,
+        "description": "Source record URLs if available."
+      },
+      {
+        "name": "source_confidence",
+        "type": "number",
+        "required": false,
+        "description": "Confidence score for the merged record."
+      },
+      {
+        "name": "raw_external_ids",
+        "type": "object",
+        "required": false,
+        "description": "Source-specific identifiers kept for traceability."
+      }
+    ]
+  },
+  "child_entities": [
+    {
+      "name": "perfume_sources",
+      "primary_key": ["perfume_id", "source_name", "raw_external_id"],
+      "fields": [
+        "perfume_id",
+        "source_name",
+        "source_url",
+        "raw_external_id",
+        "first_seen_at",
+        "last_seen_at",
+        "record_hash"
+      ]
+    },
+    {
+      "name": "perfume_notes",
+      "primary_key": ["perfume_id", "note_name", "note_role", "source_name"],
+      "fields": [
+        "perfume_id",
+        "note_name",
+        "note_role",
+        "source_name",
+        "confidence"
+      ]
+    },
+    {
+      "name": "perfume_accords",
+      "primary_key": ["perfume_id", "accord_name", "source_name"],
+      "fields": [
+        "perfume_id",
+        "accord_name",
+        "weight",
+        "source_name"
+      ]
+    },
+    {
+      "name": "perfume_relations",
+      "primary_key": ["perfume_id_1", "perfume_id_2", "relation_type", "source_name"],
+      "fields": [
+        "perfume_id_1",
+        "perfume_id_2",
+        "relation_type",
+        "source_name",
+        "confidence"
+      ]
+    },
+    {
+      "name": "perfume_images",
+      "primary_key": ["perfume_id", "image_url", "source_name"],
+      "fields": [
+        "perfume_id",
+        "image_url",
+        "image_type",
+        "source_name",
+        "license_status",
+        "priority_rank"
+      ]
+    },
+    {
+      "name": "perfume_reviews",
+      "primary_key": ["perfume_id", "source_name", "review_date", "review_hash"],
+      "fields": [
+        "perfume_id",
+        "source_name",
+        "rating",
+        "review_text",
+        "review_date",
+        "review_hash"
+      ]
+    }
+  ]
+}
